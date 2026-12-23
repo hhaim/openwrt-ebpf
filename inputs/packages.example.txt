@@ -1,0 +1,5 @@
+# One OpenWrt package per line. Comments and blank lines are ignored.
+# Copy this file to inputs/packages.txt, or collect it from the router.
+luci
+curl
+tcpdump
